@@ -1,0 +1,7 @@
+<application>
+  <component name="McpServerSettings">
+    <option name="consent" value="GRANTED" />
+    <option name="enableBraveMode" value="true" />
+    <option name="enableMcpServer" value="true" />
+  </component>
+</application>
